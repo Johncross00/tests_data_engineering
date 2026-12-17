@@ -1,0 +1,3 @@
+CREATE SCHEMA brut;
+CREATE SCHEMA core;
+CREATE SCHEMA rejets;

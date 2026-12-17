@@ -1,0 +1,96 @@
+2026-12-16 15:54:25 | INFO     | demarrage | inbox=/app/inbox date_reference=2026-12-31
+2026-12-16 15:54:26 | INFO     | referentiels | marches=30 unites=12
+2026-12-16 15:54:26 | INFO     | lecture | fichier=releves_prix_2026-10.csv encodage=utf-8 separateur=',' lignes=1284 empreinte=7b8b59f30d818b2b92940c1159f4855cb9492c4d6008dfeecab9b8b93ef520e7
+2026-12-16 15:54:26 | INFO     | fichier charge | fichier=releves_prix_2026-10.csv lignes_lues=1284 doublons_ecartes=18 versions_corrigees=15 lignes_acceptees=1222 lignes_rejetees=29 lignes_inserees=1222 lignes_mises_a_jour=0 rejets={'date_invalide': 8, 'prix_negatif': 1, 'unite_non_convertible': 2, 'prix_absent': 3, 'produit_hors_perimetre': 4, 'prix_non_numerique': 3, 'marche_absent': 2, 'prix_nul': 1, 'date_absente': 1, 'date_future': 1, 'prix_aberrant': 3}
+2026-12-16 15:54:26 | INFO     | journal | nom=releves_prix_2026-10.csv lignes_lues=1284 doublons_ecartes=18 versions_corrigees=15 lignes_acceptees=1222 lignes_rejetees=29 lignes_inserees=1222 lignes_mises_a_jour=0 statut=SUCCES
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=date_absente nb=1
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=date_future nb=1
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=date_invalide nb=8
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=marche_absent nb=2
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_aberrant nb=3
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_absent nb=3
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_negatif nb=1
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_non_numerique nb=3
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_nul nb=1
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=produit_hors_perimetre nb=4
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=unite_non_convertible nb=2
+2026-12-16 15:54:26 | INFO     | releves_valides | nb=1222
+2026-12-16 15:54:26 | INFO     | mais_median_national | mois=10 prix_median=238.00 nb=129
+2026-12-16 15:54:26 | INFO     | lecture | fichier=releves_prix_2026-11.csv encodage=utf-8-sig separateur=',' lignes=1230 empreinte=8ad228fb116b68ed06f1b93c1db09cf439341b5bb0cce0c460576b3a87c6e566
+2026-12-16 15:54:26 | INFO     | fichier charge | fichier=releves_prix_2026-11.csv lignes_lues=1230 doublons_ecartes=18 versions_corrigees=0 lignes_acceptees=1172 lignes_rejetees=40 lignes_inserees=1172 lignes_mises_a_jour=0 rejets={'unite_non_convertible': 2, 'date_invalide': 8, 'marche_absent': 10, 'produit_hors_perimetre': 2, 'prix_nul': 5, 'date_future': 4, 'prix_absent': 2, 'prix_non_numerique': 2, 'prix_aberrant': 5}
+2026-12-16 15:54:26 | INFO     | journal | nom=releves_prix_2026-10.csv lignes_lues=1284 doublons_ecartes=18 versions_corrigees=15 lignes_acceptees=1222 lignes_rejetees=29 lignes_inserees=1222 lignes_mises_a_jour=0 statut=SUCCES
+2026-12-16 15:54:26 | INFO     | journal | nom=releves_prix_2026-11.csv lignes_lues=1230 doublons_ecartes=18 versions_corrigees=0 lignes_acceptees=1172 lignes_rejetees=40 lignes_inserees=1172 lignes_mises_a_jour=0 statut=SUCCES
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=date_absente nb=1
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=date_future nb=1
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=date_invalide nb=8
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=marche_absent nb=2
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_aberrant nb=3
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_absent nb=3
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_negatif nb=1
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_non_numerique nb=3
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_nul nb=1
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=produit_hors_perimetre nb=4
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=unite_non_convertible nb=2
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=date_future nb=4
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=date_invalide nb=8
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=marche_absent nb=10
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=prix_aberrant nb=5
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=prix_absent nb=2
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=prix_non_numerique nb=2
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=prix_nul nb=5
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=produit_hors_perimetre nb=2
+2026-12-16 15:54:26 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=unite_non_convertible nb=2
+2026-12-16 15:54:27 | INFO     | releves_valides | nb=2394
+2026-12-16 15:54:27 | INFO     | mais_median_national | mois=10 prix_median=238.00 nb=129
+2026-12-16 15:54:27 | INFO     | mais_median_national | mois=11 prix_median=223.55 nb=124
+2026-12-16 15:54:27 | INFO     | lecture | fichier=releves_prix_2026-12.csv encodage=cp1252 separateur=';' lignes=694 empreinte=775fee9cc7dfc7db7b43e6093c4b20c04f291a51fd94af90c6c8859ec27c3fc0
+2026-12-16 15:54:27 | INFO     | fichier charge | fichier=releves_prix_2026-12.csv lignes_lues=694 doublons_ecartes=9 versions_corrigees=60 lignes_acceptees=666 lignes_rejetees=19 lignes_inserees=606 lignes_mises_a_jour=60 rejets={'marche_absent': 5, 'produit_hors_perimetre': 2, 'date_future': 2, 'prix_non_numerique': 1, 'prix_negatif': 1, 'date_invalide': 1, 'prix_nul': 1, 'prix_aberrant': 6}
+2026-12-16 15:54:27 | INFO     | journal | nom=releves_prix_2026-10.csv lignes_lues=1284 doublons_ecartes=18 versions_corrigees=15 lignes_acceptees=1222 lignes_rejetees=29 lignes_inserees=1222 lignes_mises_a_jour=0 statut=SUCCES
+2026-12-16 15:54:27 | INFO     | journal | nom=releves_prix_2026-11.csv lignes_lues=1230 doublons_ecartes=18 versions_corrigees=0 lignes_acceptees=1172 lignes_rejetees=40 lignes_inserees=1172 lignes_mises_a_jour=0 statut=SUCCES
+2026-12-16 15:54:27 | INFO     | journal | nom=releves_prix_2026-12.csv lignes_lues=694 doublons_ecartes=9 versions_corrigees=60 lignes_acceptees=666 lignes_rejetees=19 lignes_inserees=606 lignes_mises_a_jour=60 statut=SUCCES
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=date_absente nb=1
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=date_future nb=1
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=date_invalide nb=8
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=marche_absent nb=2
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_aberrant nb=3
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_absent nb=3
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_negatif nb=1
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_non_numerique nb=3
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=prix_nul nb=1
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=produit_hors_perimetre nb=4
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-10.csv motif=unite_non_convertible nb=2
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=date_future nb=4
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=date_invalide nb=8
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=marche_absent nb=10
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=prix_aberrant nb=5
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=prix_absent nb=2
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=prix_non_numerique nb=2
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=prix_nul nb=5
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=produit_hors_perimetre nb=2
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-11.csv motif=unite_non_convertible nb=2
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-12.csv motif=date_future nb=2
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-12.csv motif=date_invalide nb=1
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-12.csv motif=marche_absent nb=5
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-12.csv motif=prix_aberrant nb=6
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-12.csv motif=prix_negatif nb=1
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-12.csv motif=prix_non_numerique nb=1
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-12.csv motif=prix_nul nb=1
+2026-12-16 15:54:27 | INFO     | rejets | fichier_source=releves_prix_2026-12.csv motif=produit_hors_perimetre nb=2
+2026-12-16 15:54:27 | INFO     | releves_valides | nb=3000
+2026-12-16 15:54:27 | INFO     | mais_median_national | mois=10 prix_median=238.00 nb=129
+2026-12-16 15:54:27 | INFO     | mais_median_national | mois=11 prix_median=222.05 nb=124
+2026-12-16 15:54:27 | INFO     | mais_median_national | mois=12 prix_median=216.00 nb=58
+2026-12-16 15:54:27 | INFO     | pipeline termine
+2026-12-16 15:55:16 | INFO     | demarrage | inbox=/app/inbox date_reference=2026-12-31
+2026-12-16 15:55:16 | INFO     | referentiels | marches=30 unites=12
+2026-12-16 15:55:16 | INFO     | fichier ignore, empreinte deja chargee | fichier=releves_prix_2026-10.csv empreinte=7b8b59f30d818b2b92940c1159f4855cb9492c4d6008dfeecab9b8b93ef520e7 connu=releves_prix_2026-10.csv à 2026-12-16 15:54:26.015195
+2026-12-16 15:55:16 | INFO     | fichier ignore, empreinte deja chargee | fichier=releves_prix_2026-11.csv empreinte=8ad228fb116b68ed06f1b93c1db09cf439341b5bb0cce0c460576b3a87c6e566 connu=releves_prix_2026-11.csv à 2026-12-16 15:54:26.529290
+2026-12-16 15:55:16 | INFO     | fichier ignore, empreinte deja chargee | fichier=releves_prix_2026-12.csv empreinte=775fee9cc7dfc7db7b43e6093c4b20c04f291a51fd94af90c6c8859ec27c3fc0 connu=releves_prix_2026-12.csv à 2026-12-16 15:54:26.984246
+2026-12-16 15:55:16 | INFO     | pipeline termine
+2026-12-16 15:56:46 | INFO     | demarrage | inbox=/app/inbox date_reference=2026-12-31
+2026-12-16 15:56:46 | INFO     | referentiels | marches=30 unites=12
+2026-12-16 15:56:46 | INFO     | fichier ignore, empreinte deja chargee | fichier=octobre_renomme.csv empreinte=7b8b59f30d818b2b92940c1159f4855cb9492c4d6008dfeecab9b8b93ef520e7 connu=releves_prix_2026-10.csv à 2026-12-16 15:54:26.015195
+2026-12-16 15:56:46 | INFO     | fichier ignore, empreinte deja chargee | fichier=releves_prix_2026-10.csv empreinte=7b8b59f30d818b2b92940c1159f4855cb9492c4d6008dfeecab9b8b93ef520e7 connu=releves_prix_2026-10.csv à 2026-12-16 15:54:26.015195
+2026-12-16 15:56:46 | INFO     | fichier ignore, empreinte deja chargee | fichier=releves_prix_2026-11.csv empreinte=8ad228fb116b68ed06f1b93c1db09cf439341b5bb0cce0c460576b3a87c6e566 connu=releves_prix_2026-11.csv à 2026-12-16 15:54:26.529290
+2026-12-16 15:56:46 | INFO     | fichier ignore, empreinte deja chargee | fichier=releves_prix_2026-12.csv empreinte=775fee9cc7dfc7db7b43e6093c4b20c04f291a51fd94af90c6c8859ec27c3fc0 connu=releves_prix_2026-12.csv à 2026-12-16 15:54:26.984246
+2026-12-16 15:56:46 | INFO     | pipeline termine
